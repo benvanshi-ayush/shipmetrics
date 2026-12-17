@@ -1,0 +1,13 @@
+shipmetrics:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('SHIPMETRICS_PG_HOST', env_var('POSTGRES_HOST', 'localhost')) }}"
+      port: "{{ env_var('SHIPMETRICS_PG_PORT', env_var('POSTGRES_PORT', '5432')) | int }}"
+      user: "{{ env_var('SHIPMETRICS_PG_USER', env_var('POSTGRES_USER', 'shipmetrics_admin')) }}"
+      password: "{{ env_var('SHIPMETRICS_PG_PASSWORD', env_var('POSTGRES_PASSWORD', '')) }}"
+      dbname: "{{ env_var('SHIPMETRICS_PG_DB', env_var('POSTGRES_DB', 'shipmetrics')) }}"
+      schema: public
+      threads: 4
+      keepalives_idle: 0

@@ -1,0 +1,75 @@
+name: ShipMetrics CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test-and-dbt:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16.6-alpine
+        env:
+          POSTGRES_USER: shipmetrics_admin
+          POSTGRES_PASSWORD: ci_test_password
+          POSTGRES_DB: shipmetrics
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U shipmetrics_admin -d shipmetrics"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=10
+
+    env:
+      SHIPMETRICS_PG_HOST: localhost
+      SHIPMETRICS_PG_PORT: 5432
+      SHIPMETRICS_PG_DB: shipmetrics
+      SHIPMETRICS_PG_USER: shipmetrics_admin
+      SHIPMETRICS_PG_PASSWORD: ci_test_password
+      DBT_PROFILES_DIR: ${{ github.workspace }}/dbt
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run unit and PostgreSQL integration tests (pytest)
+        run: pytest
+
+      - name: Run synthetic end-to-end replay, load, validate, dbt build, and atomic publish
+        run: |
+          python -m ingestion.replay --source sample_data --landing /tmp/shipmetrics_ci_landing
+          python -m ingestion.loader --landing /tmp/shipmetrics_ci_landing --all
+          python -m ingestion.validator --all
+          cd dbt
+          dbt run --profiles-dir . --vars '{"marts_schema": "marts_build"}'
+          dbt test --profiles-dir . --vars '{"marts_schema": "marts_build"}'
+          cd ..
+          python -m ingestion.publish --source-schema marts_build --target-schema marts --batch 2018-03
+
+      - name: Verify published marts from clean checkout
+        run: |
+          python -c "
+          import os, psycopg
+          dsn = f'postgresql://{os.environ[\"SHIPMETRICS_PG_USER\"]}:{os.environ[\"SHIPMETRICS_PG_PASSWORD\"]}@localhost:5432/{os.environ[\"SHIPMETRICS_PG_DB\"]}'
+          with psycopg.connect(dsn) as conn:
+              orders_cnt = conn.execute('SELECT COUNT(*) FROM marts.fact_orders').fetchone()[0]
+              routes_cnt = conn.execute('SELECT COUNT(*) FROM marts.mart_route_priority').fetchone()[0]
+              print(f'CI verified marts.fact_orders={orders_cnt}, marts.mart_route_priority={routes_cnt}')
+              assert orders_cnt > 0 and routes_cnt > 0
+          "

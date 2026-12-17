@@ -1,0 +1,1 @@
+"""ShipMetrics test suite."""

@@ -1,0 +1,100 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Calendar date dimension covering full dataset range.
+    columns:
+      - name: date_day
+        tests: [unique, not_null]
+
+  - name: dim_customer
+    description: Order-level customer dimension (1:1 with order_id; customer_unique_id identifies distinct persons).
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: customer_unique_id
+        tests: [not_null]
+
+  - name: dim_seller
+    description: Seller dimension enriched with zip prefix centroid coordinates.
+    columns:
+      - name: seller_id
+        tests: [unique, not_null]
+
+  - name: dim_product
+    description: Product dimension with English category fallback for untranslated categories.
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+      - name: product_category_english
+        tests: [not_null]
+
+  - name: fact_orders
+    description: Order-grain fact table with pre-aggregated item, payment, and review metrics.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_id
+      - name: order_status
+        tests: [not_null]
+
+  - name: fact_order_items
+    description: Order-item grain fact table.
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fact_orders')
+                field: order_id
+      - name: order_item_id
+        tests: [not_null]
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_id
+      - name: seller_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_seller')
+                field: seller_id
+
+  - name: mart_open_overdue_orders
+    description: Open orders past their estimated delivery date as of the batch cutoff.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+
+  - name: mart_route_priority
+    description: Ranked delivery routes (seller_state -> customer_state) per evaluation_window.
+    columns:
+      - name: evaluation_window
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['full_history', 'train_early', 'eval_later']
+      - name: seller_state
+        tests: [not_null]
+      - name: customer_state
+        tests: [not_null]
+      - name: priority_score
+        tests: [not_null]
+
+  - name: mart_pipeline_health
+    description: Batch-level pipeline observability mart (loads, quarantines, warnings, durations).
+    columns:
+      - name: batch_id
+        tests: [unique, not_null]

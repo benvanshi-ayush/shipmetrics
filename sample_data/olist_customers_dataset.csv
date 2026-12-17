@@ -1,0 +1,184 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+syn_cust_0001,syn_uniq_0002,20040,rio de janeiro,RJ
+syn_cust_0002,syn_uniq_0003,20040,rio de janeiro,RJ
+syn_cust_0003,syn_uniq_0004,20040,rio de janeiro,RJ
+syn_cust_0004,syn_uniq_0005,20040,rio de janeiro,RJ
+syn_cust_0005,syn_uniq_0006,20040,rio de janeiro,RJ
+syn_cust_0006,syn_uniq_0007,20040,rio de janeiro,RJ
+syn_cust_0007,syn_uniq_0008,20040,rio de janeiro,RJ
+syn_cust_0008,syn_uniq_0009,20040,rio de janeiro,RJ
+syn_cust_0009,syn_uniq_0010,20040,rio de janeiro,RJ
+syn_cust_0010,syn_uniq_0011,20040,rio de janeiro,RJ
+syn_cust_0011,syn_uniq_0012,20040,rio de janeiro,RJ
+syn_cust_0012,syn_uniq_0013,20040,rio de janeiro,RJ
+syn_cust_0013,syn_uniq_0014,20040,rio de janeiro,RJ
+syn_cust_0014,syn_uniq_0015,20040,rio de janeiro,RJ
+syn_cust_0015,syn_uniq_0016,20040,rio de janeiro,RJ
+syn_cust_0016,syn_uniq_0017,20040,rio de janeiro,RJ
+syn_cust_0017,syn_uniq_0018,20040,rio de janeiro,RJ
+syn_cust_0018,syn_uniq_0019,20040,rio de janeiro,RJ
+syn_cust_0019,syn_uniq_0020,20040,rio de janeiro,RJ
+syn_cust_0020,syn_uniq_0021,20040,rio de janeiro,RJ
+syn_cust_0021,syn_uniq_0022,20040,rio de janeiro,RJ
+syn_cust_0022,syn_uniq_0023,20040,rio de janeiro,RJ
+syn_cust_0023,syn_uniq_0024,20040,rio de janeiro,RJ
+syn_cust_0024,syn_uniq_0025,20040,rio de janeiro,RJ
+syn_cust_0025,syn_uniq_0026,20040,rio de janeiro,RJ
+syn_cust_0026,syn_uniq_0027,20040,rio de janeiro,RJ
+syn_cust_0027,syn_uniq_0028,20040,rio de janeiro,RJ
+syn_cust_0028,syn_uniq_0029,20040,rio de janeiro,RJ
+syn_cust_0029,syn_uniq_0030,20040,rio de janeiro,RJ
+syn_cust_0030,syn_uniq_0031,20040,rio de janeiro,RJ
+syn_cust_0031,syn_uniq_0032,20040,rio de janeiro,RJ
+syn_cust_0032,syn_uniq_0033,20040,rio de janeiro,RJ
+syn_cust_0033,syn_uniq_0034,20040,rio de janeiro,RJ
+syn_cust_0034,syn_uniq_0035,20040,rio de janeiro,RJ
+syn_cust_0035,syn_uniq_0036,20040,rio de janeiro,RJ
+syn_cust_0036,syn_uniq_0037,20040,rio de janeiro,RJ
+syn_cust_0037,syn_uniq_0038,20040,rio de janeiro,RJ
+syn_cust_0038,syn_uniq_0039,20040,rio de janeiro,RJ
+syn_cust_0039,syn_uniq_0040,20040,rio de janeiro,RJ
+syn_cust_0040,syn_uniq_0041,20040,rio de janeiro,RJ
+syn_cust_0041,syn_uniq_0042,20040,rio de janeiro,RJ
+syn_cust_0042,syn_uniq_0043,20040,rio de janeiro,RJ
+syn_cust_0043,syn_uniq_0044,20040,rio de janeiro,RJ
+syn_cust_0044,syn_uniq_0045,20040,rio de janeiro,RJ
+syn_cust_0045,syn_uniq_0046,20040,rio de janeiro,RJ
+syn_cust_0046,syn_uniq_0047,20040,rio de janeiro,RJ
+syn_cust_0047,syn_uniq_0048,20040,rio de janeiro,RJ
+syn_cust_0048,syn_uniq_0049,20040,rio de janeiro,RJ
+syn_cust_0049,syn_uniq_0050,20040,rio de janeiro,RJ
+syn_cust_0050,syn_uniq_0001,20040,rio de janeiro,RJ
+syn_cust_0051,syn_uniq_0002,20040,rio de janeiro,RJ
+syn_cust_0052,syn_uniq_0003,20040,rio de janeiro,RJ
+syn_cust_0053,syn_uniq_0004,20040,rio de janeiro,RJ
+syn_cust_0054,syn_uniq_0005,20040,rio de janeiro,RJ
+syn_cust_0055,syn_uniq_0006,20040,rio de janeiro,RJ
+syn_cust_0056,syn_uniq_0007,20040,rio de janeiro,RJ
+syn_cust_0057,syn_uniq_0008,20040,rio de janeiro,RJ
+syn_cust_0058,syn_uniq_0009,20040,rio de janeiro,RJ
+syn_cust_0059,syn_uniq_0010,20040,rio de janeiro,RJ
+syn_cust_0060,syn_uniq_0011,20040,rio de janeiro,RJ
+syn_cust_0061,syn_uniq_0012,40010,salvador,BA
+syn_cust_0062,syn_uniq_0013,40010,salvador,BA
+syn_cust_0063,syn_uniq_0014,40010,salvador,BA
+syn_cust_0064,syn_uniq_0015,40010,salvador,BA
+syn_cust_0065,syn_uniq_0016,40010,salvador,BA
+syn_cust_0066,syn_uniq_0017,40010,salvador,BA
+syn_cust_0067,syn_uniq_0018,40010,salvador,BA
+syn_cust_0068,syn_uniq_0019,40010,salvador,BA
+syn_cust_0069,syn_uniq_0020,40010,salvador,BA
+syn_cust_0070,syn_uniq_0021,40010,salvador,BA
+syn_cust_0071,syn_uniq_0022,40010,salvador,BA
+syn_cust_0072,syn_uniq_0023,40010,salvador,BA
+syn_cust_0073,syn_uniq_0024,40010,salvador,BA
+syn_cust_0074,syn_uniq_0025,40010,salvador,BA
+syn_cust_0075,syn_uniq_0026,40010,salvador,BA
+syn_cust_0076,syn_uniq_0027,40010,salvador,BA
+syn_cust_0077,syn_uniq_0028,40010,salvador,BA
+syn_cust_0078,syn_uniq_0029,40010,salvador,BA
+syn_cust_0079,syn_uniq_0030,40010,salvador,BA
+syn_cust_0080,syn_uniq_0031,40010,salvador,BA
+syn_cust_0081,syn_uniq_0032,40010,salvador,BA
+syn_cust_0082,syn_uniq_0033,40010,salvador,BA
+syn_cust_0083,syn_uniq_0034,40010,salvador,BA
+syn_cust_0084,syn_uniq_0035,40010,salvador,BA
+syn_cust_0085,syn_uniq_0036,40010,salvador,BA
+syn_cust_0086,syn_uniq_0037,40010,salvador,BA
+syn_cust_0087,syn_uniq_0038,40010,salvador,BA
+syn_cust_0088,syn_uniq_0039,40010,salvador,BA
+syn_cust_0089,syn_uniq_0040,40010,salvador,BA
+syn_cust_0090,syn_uniq_0041,40010,salvador,BA
+syn_cust_0091,syn_uniq_0042,40010,salvador,BA
+syn_cust_0092,syn_uniq_0043,40010,salvador,BA
+syn_cust_0093,syn_uniq_0044,40010,salvador,BA
+syn_cust_0094,syn_uniq_0045,40010,salvador,BA
+syn_cust_0095,syn_uniq_0046,40010,salvador,BA
+syn_cust_0096,syn_uniq_0047,40010,salvador,BA
+syn_cust_0097,syn_uniq_0048,40010,salvador,BA
+syn_cust_0098,syn_uniq_0049,40010,salvador,BA
+syn_cust_0099,syn_uniq_0050,40010,salvador,BA
+syn_cust_0100,syn_uniq_0001,40010,salvador,BA
+syn_cust_0101,syn_uniq_0002,40010,salvador,BA
+syn_cust_0102,syn_uniq_0003,40010,salvador,BA
+syn_cust_0103,syn_uniq_0004,40010,salvador,BA
+syn_cust_0104,syn_uniq_0005,40010,salvador,BA
+syn_cust_0105,syn_uniq_0006,40010,salvador,BA
+syn_cust_0106,syn_uniq_0007,40010,salvador,BA
+syn_cust_0107,syn_uniq_0008,40010,salvador,BA
+syn_cust_0108,syn_uniq_0009,40010,salvador,BA
+syn_cust_0109,syn_uniq_0010,40010,salvador,BA
+syn_cust_0110,syn_uniq_0011,40010,salvador,BA
+syn_cust_0111,syn_uniq_0012,40010,salvador,BA
+syn_cust_0112,syn_uniq_0013,40010,salvador,BA
+syn_cust_0113,syn_uniq_0014,40010,salvador,BA
+syn_cust_0114,syn_uniq_0015,40010,salvador,BA
+syn_cust_0115,syn_uniq_0016,40010,salvador,BA
+syn_cust_0116,syn_uniq_0017,40010,salvador,BA
+syn_cust_0117,syn_uniq_0018,40010,salvador,BA
+syn_cust_0118,syn_uniq_0019,40010,salvador,BA
+syn_cust_0119,syn_uniq_0020,40010,salvador,BA
+syn_cust_0120,syn_uniq_0021,40010,salvador,BA
+syn_cust_0121,syn_uniq_0022,01001,sao paulo,SP
+syn_cust_0122,syn_uniq_0023,01001,sao paulo,SP
+syn_cust_0123,syn_uniq_0024,01001,sao paulo,SP
+syn_cust_0124,syn_uniq_0025,01001,sao paulo,SP
+syn_cust_0125,syn_uniq_0026,01001,sao paulo,SP
+syn_cust_0126,syn_uniq_0027,01001,sao paulo,SP
+syn_cust_0127,syn_uniq_0028,01001,sao paulo,SP
+syn_cust_0128,syn_uniq_0029,01001,sao paulo,SP
+syn_cust_0129,syn_uniq_0030,01001,sao paulo,SP
+syn_cust_0130,syn_uniq_0031,01001,sao paulo,SP
+syn_cust_0131,syn_uniq_0032,01001,sao paulo,SP
+syn_cust_0132,syn_uniq_0033,01001,sao paulo,SP
+syn_cust_0133,syn_uniq_0034,01001,sao paulo,SP
+syn_cust_0134,syn_uniq_0035,01001,sao paulo,SP
+syn_cust_0135,syn_uniq_0036,01001,sao paulo,SP
+syn_cust_0136,syn_uniq_0037,01001,sao paulo,SP
+syn_cust_0137,syn_uniq_0038,01001,sao paulo,SP
+syn_cust_0138,syn_uniq_0039,01001,sao paulo,SP
+syn_cust_0139,syn_uniq_0040,01001,sao paulo,SP
+syn_cust_0140,syn_uniq_0041,01001,sao paulo,SP
+syn_cust_0141,syn_uniq_0042,01001,sao paulo,SP
+syn_cust_0142,syn_uniq_0043,01001,sao paulo,SP
+syn_cust_0143,syn_uniq_0044,01001,sao paulo,SP
+syn_cust_0144,syn_uniq_0045,01001,sao paulo,SP
+syn_cust_0145,syn_uniq_0046,01001,sao paulo,SP
+syn_cust_0146,syn_uniq_0047,01001,sao paulo,SP
+syn_cust_0147,syn_uniq_0048,01001,sao paulo,SP
+syn_cust_0148,syn_uniq_0049,01001,sao paulo,SP
+syn_cust_0149,syn_uniq_0050,01001,sao paulo,SP
+syn_cust_0150,syn_uniq_0001,01001,sao paulo,SP
+syn_cust_0151,syn_uniq_0002,01001,sao paulo,SP
+syn_cust_0152,syn_uniq_0003,01001,sao paulo,SP
+syn_cust_0153,syn_uniq_0004,01001,sao paulo,SP
+syn_cust_0154,syn_uniq_0005,01001,sao paulo,SP
+syn_cust_0155,syn_uniq_0006,01001,sao paulo,SP
+syn_cust_0156,syn_uniq_0007,01001,sao paulo,SP
+syn_cust_0157,syn_uniq_0008,01001,sao paulo,SP
+syn_cust_0158,syn_uniq_0009,01001,sao paulo,SP
+syn_cust_0159,syn_uniq_0010,01001,sao paulo,SP
+syn_cust_0160,syn_uniq_0011,01001,sao paulo,SP
+syn_cust_0161,syn_uniq_0012,01001,sao paulo,SP
+syn_cust_0162,syn_uniq_0013,01001,sao paulo,SP
+syn_cust_0163,syn_uniq_0014,01001,sao paulo,SP
+syn_cust_0164,syn_uniq_0015,01001,sao paulo,SP
+syn_cust_0165,syn_uniq_0016,01001,sao paulo,SP
+syn_cust_0166,syn_uniq_0017,01001,sao paulo,SP
+syn_cust_0167,syn_uniq_0018,01001,sao paulo,SP
+syn_cust_0168,syn_uniq_0019,01001,sao paulo,SP
+syn_cust_0169,syn_uniq_0020,01001,sao paulo,SP
+syn_cust_0170,syn_uniq_0021,01001,sao paulo,SP
+syn_cust_0171,syn_uniq_0022,01001,sao paulo,SP
+syn_cust_0172,syn_uniq_0023,01001,sao paulo,SP
+syn_cust_0173,syn_uniq_0024,01001,sao paulo,SP
+syn_cust_0174,syn_uniq_0025,01001,sao paulo,SP
+syn_cust_0175,syn_uniq_0026,01001,sao paulo,SP
+syn_cust_0176,syn_uniq_0027,01001,sao paulo,SP
+syn_cust_0177,syn_uniq_0028,01001,sao paulo,SP
+syn_cust_0178,syn_uniq_0029,01001,sao paulo,SP
+syn_cust_0179,syn_uniq_0030,01001,sao paulo,SP
+syn_cust_0180,syn_uniq_0031,01001,sao paulo,SP
+syn_cust_multi,syn_uniq_multi,20040,rio de janeiro,RJ
+syn_cust_overdue,syn_uniq_overdue,40010,salvador,BA
+syn_cust_badts,syn_uniq_badts,01001,sao paulo,SP

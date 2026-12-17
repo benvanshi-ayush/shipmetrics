@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+norecursedirs = ["airflow/logs", "data", ".venv", "dbt/target", "dbt/dbt_packages", "backups"]
+addopts = "-v --tb=short"
